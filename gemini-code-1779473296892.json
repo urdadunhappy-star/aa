@@ -1,0 +1,67 @@
+[
+    {
+        "id": "prod-001",
+        "name": "Heavyweight Hemp-Cotton Tee",
+        "category": "Essentials / Tops",
+        "price": 38.0,
+        "rating": 4.9,
+        "reviewCount": 342,
+        "tags": ["Best Seller", "Sustainable", "Heavyweight"],
+        "color": "Matcha Green",
+        "fabric_weight": "7.6 oz",
+        "description": "Crafted from an eco-friendly blend of organic hemp and long-staple combed cotton. Garment-dyed for a vintage feel.",
+        "imageSrc": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?q=80&w=600&auto=format&fit=crop"
+    },
+    {
+        "id": "prod-002",
+        "name": "Studio-to-Street High-Compaction Flared Leggings",
+        "category": "Activewear",
+        "price": 78.0,
+        "rating": 4.8,
+        "reviewCount": 1205,
+        "tags": ["Viral", "Best Seller"],
+        "color": "Midnight Slate",
+        "fabric_weight": "N/A",
+        "description": "Engineered with 4-way ultra-stretch micro-interlock fabric.",
+        "imageSrc": "https://images.unsplash.com/photo-1506152983158-b4a74a01c721?q=80&w=600&auto=format&fit=crop"
+    },
+    {
+        "id": "prod-003",
+        "name": "Textured Pointelle Knit Polo",
+        "category": "Quiet Luxury / Tops",
+        "price": 92.0,
+        "rating": 4.7,
+        "reviewCount": 188,
+        "tags": ["Elevated", "New Arrival"],
+        "color": "Vanilla Cream",
+        "fabric_weight": "Mid-weight Knit",
+        "description": "An open-stitch pointelle knit shirt bringing refined luxury to daily wear.",
+        "imageSrc": "https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?q=80&w=600&auto=format&fit=crop"
+    },
+    {
+        "id": "prod-004",
+        "name": "Tailored Silk Vest",
+        "category": "Tailoring / Vests",
+        "price": 120.0,
+        "rating": 4.9,
+        "reviewCount": 96,
+        "tags": ["Quiet Luxury"],
+        "color": "Toasted Almond",
+        "fabric_weight": "Lightweight Lining",
+        "description": "A refined, fully-lined vest tailored from a high-grade silk and linen blend.",
+        "imageSrc": "https://images.unsplash.com/photo-1544022613-e87ca75a784a?q=80&w=600&auto=format&fit=crop"
+    },
+    {
+        "id": "prod-005",
+        "name": "Retro Mesh Streetwear Trainer",
+        "category": "Footwear",
+        "price": 140.0,
+        "rating": 4.6,
+        "reviewCount": 512,
+        "tags": ["90s Revival", "Trending"],
+        "color": "Silver Metallic / Ice Blue",
+        "fabric_weight": "N/A",
+        "description": "Inspired by 90s running aesthetics. Combines ultra-breathable open mesh panels.",
+        "imageSrc": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=600&auto=format&fit=crop"
+    }
+]
